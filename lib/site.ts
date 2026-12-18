@@ -13,7 +13,7 @@ export const site = {
   nameJa: "ミカノコスタジオ",
   url: "https://mikanoko.studio",
   email: "hello@mikanoko.studio",
-  foundedYear: 2025,
+  foundedYear: 2024,
   /** The name that goes on App Store / Google Play listings. */
   legalEntity: "Mikanoko Studio",
   tagline: "We make small software. Some of it is useful.",
